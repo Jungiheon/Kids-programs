@@ -579,6 +579,28 @@
    "date_start": "2026-12-19"
   },
   {
+   "id": "gangdong-jungang-christmas-concert",
+   "status": "upcoming",
+   "title": "크리스마스 가족 음악회 (앙상블 쁘띠꼬숑)",
+   "short": "크리스마스 가족 음악회",
+   "org": "강동중앙도서관",
+   "field": "experience",
+   "district": "강동",
+   "weekend": true,
+   "days": "토",
+   "schedule": "12/20(토) 15:30 (1부 낭독+클래식, 2부 가족 악기 체험)",
+   "target": "누구나 (100명)",
+   "fee": "무료",
+   "seat_label": "",
+   "seat_detail": "포털 등록 전 · 12/03 10:00 접수 시작 예정",
+   "registration": "12/03(수) 10:00 ~ (누리집 접수)",
+   "note": "강동구 소식 12월호 안내 · 포털 프로그램 페이지는 아직 미등록 · 그림책 『누가 산타에게 선물을 준 걸까』 낭독+연주",
+   "opens_at": "2026-12-03T10:00:00+09:00",
+   "opens_label": "12/03(수) 10:00",
+   "url": "https://egangdong.kr/vol593/sub_06.html",
+   "date_start": "2026-12-20"
+  },
+  {
    "id": "guri-jangja-moss-wreath",
    "status": "open",
    "title": "공기정화 모스로 만나는 크리스마스 리스 만들기 (자녀와 함께)",
