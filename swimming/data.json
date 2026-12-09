@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "base_area": "서울 광진구 광장동 기준",
   "target": "초등 2학년(2018년생)",
   "summary": {
-    "closest_cheap": "광진구민체육센터 화·목반 월 22,000원 · 자차 3분",
-    "cheapest": "서울숲복합문화체육센터 초등 화·목반 월 17,500원 · 자차 25분",
-    "weekend": "광진문화예술회관 토요 어린이 수영 월 33,000원 · 자차 18분",
-    "small_group": "시립성동청소년센터 토요 1:5 소그룹 70,000~110,000원 (구민 제한 없음)"
+    "closest_cheap": "광진구민체육센터 화·목반 월 22,000원 · 자차 3분 (관람석 있음)",
+    "small_group": "광진 3곳 평일 1:6 소그룹 월 100,000~132,000원",
+    "weekend": "광진문화예술회관 토요 어린이 수영 월 33,000원 (11·13시 중급·상급, 정원 15명 · 관람석 없음)",
+    "weekend_junggok": "중곡문화체육센터 토요수영 월 90,000원 (11·12시, 정원 15명 · 관람석 있음 · 12/15까지 휴관)"
   },
   "programs": [
     {
@@ -28,7 +28,7 @@
       "fee_text": "월 33,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/49",
       "phone": "02-2049-4800",
-      "note": "집에서 자차 3분으로 가장 가깝고, 성인 6레인 + 어린이 전용풀 + 온수풀을 갖춘 시설이에요.",
+      "note": "집에서 자차 3분으로 가장 가깝고, 성인 6레인 + 어린이 전용풀 + 온수풀 + 관람석(지하 1층)을 갖추고 있어요.",
       "recommended": true
     },
     {
@@ -50,7 +50,7 @@
       "fee_text": "월 22,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/49",
       "phone": "02-2049-4800",
-      "note": "가까운 거리 + 월 22,000원으로 가격과 이동 시간을 함께 보면 가장 유리한 반이에요.",
+      "note": "자차 3분 · 월 22,000원. 지하 1층 관람석에서 내려다볼 수 있어요.",
       "recommended": true
     },
     {
@@ -72,7 +72,7 @@
       "fee_text": "월 132,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/49",
       "phone": "02-2049-4800",
-      "note": "일반반보다 4배 비싸지만 1:6이라 아이 한 명이 받는 지도 시간이 확실해요.",
+      "note": "강사 1명당 6명 집중 지도. 특화 강좌라 할인 혜택은 적용되지 않아요.",
       "recommended": false
     },
     {
@@ -94,7 +94,7 @@
       "fee_text": "월 100,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/49",
       "phone": "02-2049-4800",
-      "note": "집 앞 소그룹 중 가장 저렴한 주 2회 10만 원.",
+      "note": "집 앞 소그룹 중 가장 부담이 적은 주 2회 10만 원.",
       "recommended": false
     },
     {
@@ -116,7 +116,7 @@
       "fee_text": "월 33,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/50",
       "phone": "02-3408-4900",
-      "note": "성인 6레인과 별도 어린이풀을 갖춰 아이들이 덜 부대껴요. 정원이 35~50명으로 광진구민센터보다 작아요.",
+      "note": "성인 6레인 + 별도 어린이풀 + 보호자 관람석. 12/15까지 물탱크 교체 공사로 임시 휴관.",
       "recommended": false
     },
     {
@@ -138,7 +138,7 @@
       "fee_text": "월 22,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/50",
       "phone": "02-3408-4900",
-      "note": "자차 14분이면 월 22,000원에 별도 어린이풀까지 쓸 수 있어요.",
+      "note": "자차 14분 · 별도 어린이풀 · 보호자 관람석. 12/15까지 임시 휴관.",
       "recommended": false
     },
     {
@@ -155,12 +155,12 @@
       "type_label": "1:6 소그룹",
       "schedule": "월·수·금 / 화·목 (요일별 시간 접수 화면 확인)",
       "age": "초등학생",
-      "capacity": "6명",
+      "capacity": "6~12명",
       "fee": 132000,
       "fee_text": "월 100,000~132,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/50",
       "phone": "02-3408-4900",
-      "note": "월·수·금 132,000원, 화·목 100,000원이에요(요일에 따라 다름).",
+      "note": "월·수·금 132,000원, 화·목 100,000원이에요. 12/15까지 임시 휴관.",
       "recommended": false
     },
     {
@@ -182,8 +182,8 @@
       "fee_text": "월 90,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/50",
       "phone": "02-3408-4900",
-      "note": "토요반은 15명 소규모지만 주 1회 90,000원이라 평일 일반반보다 비싸요.",
-      "recommended": false
+      "note": "보호자 관람석에서 볼 수 있는 토요 15명 소규모 반. 12/15까지 임시 휴관.",
+      "recommended": true
     },
     {
       "id": "gjmoon-mon",
@@ -199,12 +199,12 @@
       "type_label": "일반 그룹",
       "schedule": "월·수·금 16:00 · 17:00 (주 3회)",
       "age": "초등학생",
-      "capacity": "반별 상이",
+      "capacity": "30~70명",
       "fee": 33000,
       "fee_text": "월 33,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/48",
       "phone": "02-2049-4570",
-      "note": "성인 6레인 + 어린이풀·유아풀·온탕풀. 주차 3시간 무료(강좌 등록회원).",
+      "note": "성인 6레인 + 어린이풀·유아풀·온탕풀. 별도 관람석은 없어요.",
       "recommended": false
     },
     {
@@ -221,12 +221,12 @@
       "type_label": "일반 그룹",
       "schedule": "화·목 16:00 · 17:00 (주 2회)",
       "age": "초등학생",
-      "capacity": "반별 상이",
+      "capacity": "70명",
       "fee": 22000,
       "fee_text": "월 22,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/48",
       "phone": "02-2049-4570",
-      "note": "자차 18분, 주 2회 22,000원.",
+      "note": "자차 18분, 주 2회 22,000원. 별도 관람석은 없어요.",
       "recommended": false
     },
     {
@@ -241,14 +241,14 @@
       "day_type": "weekend",
       "title": "토요 어린이 수영 (수준별 4개 반)",
       "type_label": "주말반",
-      "schedule": "토 10:00 · 11:00 · 12:00 · 13:00 (수준별 분반)",
+      "schedule": "토 10:00·12:00(기초·초급) / 11:00·13:00(중급·상급)",
       "age": "초등학생",
       "capacity": "15명(반별)",
       "fee": 33000,
       "fee_text": "월 33,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/48",
       "phone": "02-2049-4570",
-      "note": "주말반 중 가장 저렴해요. 수준별로 반이 나뉘고 반당 15명이에요.",
+      "note": "11시·13시 중급·상급 반이 있고 정원 15명이에요. 다만 별도 관람석은 없어요.",
       "recommended": true
     },
     {
@@ -265,540 +265,12 @@
       "type_label": "1:6 소그룹",
       "schedule": "월·수·금 / 화·목 (요일별 시간 접수 화면 확인)",
       "age": "초등학생",
-      "capacity": "6명",
+      "capacity": "6~12명",
       "fee": 132000,
       "fee_text": "월 100,000~132,000원",
       "url": "https://booking.gwangjin.or.kr/fmcs/48",
       "phone": "02-2049-4570",
-      "note": "월·수·금 132,000원, 화·목 100,000원이에요(요일에 따라 다름).",
-      "recommended": false
-    },
-    {
-      "id": "cheonho-week2",
-      "district": "강동구",
-      "facility": "천호어울림수영장",
-      "operator": "강동구도시관리공단",
-      "address": "서울 강동구 올림픽로80길 60",
-      "drive_min": 13,
-      "drive_km": 2.9,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 주2회 (월·수 / 화·목)",
-      "type_label": "일반 그룹",
-      "schedule": "월·수 또는 화·목 16:00 · 17:00 (주 2회)",
-      "age": "초등학생",
-      "capacity": "반별 상이",
-      "fee": 27000,
-      "fee_text": "월 27,000원",
-      "url": "https://sugang.igangdong.or.kr/",
-      "phone": "02-2045-7690",
-      "note": "신축 시설. 다만 2026-12-08 하자보수 공사 휴장·환불 공지가 있어 개강·재개 일정은 수강시스템 공지 확인이 필요해요.",
-      "recommended": true
-    },
-    {
-      "id": "cheonho-sat",
-      "district": "강동구",
-      "facility": "천호어울림수영장",
-      "operator": "강동구도시관리공단",
-      "address": "서울 강동구 올림픽로80길 60",
-      "drive_min": 13,
-      "drive_km": 2.9,
-      "group_type": "small",
-      "day_type": "weekend",
-      "title": "토요 소그룹",
-      "type_label": "소그룹 (주말)",
-      "schedule": "토요일 (정확한 시간은 접수 화면 확인)",
-      "age": "초등학생",
-      "capacity": "미확인",
-      "fee": 57200,
-      "fee_text": "월 57,200원",
-      "url": "https://sugang.igangdong.or.kr/",
-      "phone": "02-2045-7690",
-      "note": "가까운 신축 시설의 토요 소그룹. 다만 하자보수 휴장 공지로 12월 운영 여부는 확인이 필요해요.",
-      "recommended": false
-    },
-    {
-      "id": "godeok-week2",
-      "district": "강동구",
-      "facility": "고덕어울림수영장",
-      "operator": "강동구도시관리공단",
-      "address": "서울 강동구 고덕동",
-      "drive_min": 20,
-      "drive_km": 9.9,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 주2회",
-      "type_label": "일반 그룹",
-      "schedule": "주 2회 (요일·시간 접수 화면 확인)",
-      "age": "초등학생",
-      "capacity": "반별 상이",
-      "fee": 27000,
-      "fee_text": "월 27,000원",
-      "url": "https://sugang.igangdong.or.kr/",
-      "phone": "",
-      "note": "신축 시설. 겨울방학 특강도 별도로 열려요(2026-12-08 공지).",
-      "recommended": false
-    },
-    {
-      "id": "gd-office",
-      "district": "강동구",
-      "facility": "강동구민회관",
-      "operator": "강동구도시관리공단",
-      "address": "",
-      "drive_min": 20,
-      "drive_km": 5.8,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 일반",
-      "type_label": "일반 그룹",
-      "schedule": "요일·시간 접수 화면 확인",
-      "age": "초등학생",
-      "capacity": "반별 상이",
-      "fee": 30000,
-      "fee_text": "월 2~3만원대",
-      "url": "https://sugang.igangdong.or.kr/",
-      "phone": "02-488-5542",
-      "note": "월 2~3만원대로 저렴한 편이지만 반 편성·시간은 접수 화면에서 확인해야 해요.",
-      "recommended": false
-    },
-    {
-      "id": "onjo-small",
-      "district": "강동구",
-      "facility": "온조대왕문화체육관",
-      "operator": "강동구도시관리공단",
-      "address": "서울 강동구 고덕로 285",
-      "drive_min": 23,
-      "drive_km": 9.6,
-      "group_type": "small",
-      "day_type": "weekday",
-      "title": "초1~3 소수정예 (화·목 15시)",
-      "type_label": "소수정예 7명",
-      "schedule": "화·목 15:00 (주 2회)",
-      "age": "초등 1~3학년",
-      "capacity": "7명",
-      "fee": 100000,
-      "fee_text": "월 100,000원",
-      "url": "https://sugang.igangdong.or.kr/",
-      "phone": "02-2045-7800",
-      "note": "초1~3학년만 7명 소수정예로 모집해 학년이 딱 맞아요. 다만 15시라 학교 하교 시간과 겹치는지 확인이 필요해요.",
-      "recommended": false
-    },
-    {
-      "id": "gangil",
-      "district": "강동구",
-      "facility": "강일구민체육센터",
-      "operator": "강동구도시관리공단",
-      "address": "서울 강동구 아리수로93길 51",
-      "drive_min": 24,
-      "drive_km": 10.0,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 일반",
-      "type_label": "일반 그룹",
-      "schedule": "요일·시간 접수 화면 확인",
-      "age": "초등학생",
-      "capacity": "반별 상이",
-      "fee": 30000,
-      "fee_text": "월 2~3만원대",
-      "url": "https://sugang.igangdong.or.kr/",
-      "phone": "02-2045-7670",
-      "note": "월 2~3만원대 일반반. 자차 24분으로 이 목록의 강동 시설 중 가장 멀어요.",
-      "recommended": false
-    },
-    {
-      "id": "gd-youth",
-      "district": "강동구",
-      "facility": "강동유소년스포츠센터",
-      "operator": "강동구도시관리공단",
-      "address": "서울 강동구 상일로12길 60",
-      "drive_min": 24,
-      "drive_km": 10.1,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 일반 (유소년 전용 풀)",
-      "type_label": "일반 그룹",
-      "schedule": "요일·시간 접수 화면 확인",
-      "age": "초등학생",
-      "capacity": "반별 상이",
-      "fee": 30000,
-      "fee_text": "월 2~3만원대",
-      "url": "https://sugang.igangdong.or.kr/",
-      "phone": "02-3428-7979",
-      "note": "유소년 전용 20m 4레인. 어른 이용객이 없어 아이가 편하게 배울 수 있어요.",
-      "recommended": false
-    },
-    {
-      "id": "olympic-mon",
-      "district": "송파구",
-      "facility": "올림픽수영장",
-      "operator": "KSPO&CO (국민체육진흥공단)",
-      "address": "서울 송파구 올림픽로 424 (방이동)",
-      "drive_min": 19,
-      "drive_km": 5.7,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 (월·수·금)",
-      "type_label": "일반 그룹 (50m 풀)",
-      "schedule": "월·수·금 16:00 · 17:00 (주 3회 · 50분)",
-      "age": "초등~중학생",
-      "capacity": "반별 상이",
-      "fee": 55000,
-      "fee_text": "월 55,000원",
-      "url": "https://www.ksponco.or.kr/sports/courses/158?mid=a50101000000",
-      "phone": "02-2180-3743",
-      "note": "88올림픽 50m 국제규격 풀.",
-      "recommended": false
-    },
-    {
-      "id": "olympic-tue",
-      "district": "송파구",
-      "facility": "올림픽수영장",
-      "operator": "KSPO&CO (국민체육진흥공단)",
-      "address": "서울 송파구 올림픽로 424 (방이동)",
-      "drive_min": 19,
-      "drive_km": 5.7,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 (화·목)",
-      "type_label": "일반 그룹 (50m 풀)",
-      "schedule": "화·목 16:00 · 17:00 (주 2회 · 50분)",
-      "age": "초등~중학생",
-      "capacity": "반별 상이",
-      "fee": 45000,
-      "fee_text": "월 45,000원",
-      "url": "https://www.ksponco.or.kr/sports/courses/158?mid=a50101000000",
-      "phone": "02-2180-3743",
-      "note": "50m 풀에서 주 2회 45,000원. 광진·성동보다 비싸지만 시설 규모가 달라요.",
-      "recommended": false
-    },
-    {
-      "id": "olympic-small-tue",
-      "district": "송파구",
-      "facility": "올림픽수영장",
-      "operator": "KSPO&CO (국민체육진흥공단)",
-      "address": "서울 송파구 올림픽로 424 (방이동)",
-      "drive_min": 19,
-      "drive_km": 5.7,
-      "group_type": "small",
-      "day_type": "weekday",
-      "title": "어린이 소수정예 (화·목)",
-      "type_label": "소수정예 5명",
-      "schedule": "화·목 16:00 · 17:00 (주 2회 · 50분)",
-      "age": "초등~중학생",
-      "capacity": "5명",
-      "fee": 150000,
-      "fee_text": "월 150,000원",
-      "url": "https://www.ksponco.or.kr/sports/courses/158?mid=a50101000000",
-      "phone": "02-2180-3743",
-      "note": "정원 5명 소수정예. 할인 적용 제외.",
-      "recommended": false
-    },
-    {
-      "id": "olympic-small-mon",
-      "district": "송파구",
-      "facility": "올림픽수영장",
-      "operator": "KSPO&CO (국민체육진흥공단)",
-      "address": "서울 송파구 올림픽로 424 (방이동)",
-      "drive_min": 19,
-      "drive_km": 5.7,
-      "group_type": "small",
-      "day_type": "weekday",
-      "title": "어린이 소수정예 (월·수·금)",
-      "type_label": "소수정예 5명",
-      "schedule": "월·수·금 16:00 · 17:00 (주 3회 · 50분)",
-      "age": "초등~중학생",
-      "capacity": "5명",
-      "fee": 200000,
-      "fee_text": "월 200,000원",
-      "url": "https://www.ksponco.or.kr/sports/courses/158?mid=a50101000000",
-      "phone": "02-2180-3743",
-      "note": "주 3회 소수정예 20만 원. 이 목록에서 가장 비싼 반이에요.",
-      "recommended": false
-    },
-    {
-      "id": "songpa-sports",
-      "district": "송파구",
-      "facility": "송파구체육문화회관",
-      "operator": "송파구시설관리공단",
-      "address": "서울 송파구 양산로 15 (거여동)",
-      "drive_min": 33,
-      "drive_km": 10.5,
-      "group_type": "general",
-      "day_type": "weekend",
-      "title": "초등 수영 (토요반)",
-      "type_label": "주말반",
-      "schedule": "토 09:00 · 10:00 (50분)",
-      "age": "초등학생 (유아풀반 초1~3)",
-      "capacity": "7~13명(반별)",
-      "fee": 60000,
-      "fee_text": "월 60,000원",
-      "url": "https://www.esongpa.or.kr/",
-      "phone": "02-402-3291",
-      "note": "초1~3 유아풀반은 정원 7명으로 작아요. 자차 33분이라 거리는 가장 멀어요.",
-      "recommended": false
-    },
-    {
-      "id": "seoulsup-mon",
-      "district": "성동구",
-      "facility": "서울숲복합문화체육센터",
-      "operator": "성동구도시관리공단",
-      "address": "서울 성동구 왕십리로11길 19",
-      "drive_min": 25,
-      "drive_km": 6.3,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "초등수영 (8~13세, 월·수·금)",
-      "type_label": "일반 그룹",
-      "schedule": "월·수·금 16:10 · 17:10 (50분)",
-      "age": "8~13세",
-      "capacity": "50명(반별)",
-      "fee": 26500,
-      "fee_text": "월 26,500원",
-      "url": "https://sports.happysd.or.kr/fmcs/441",
-      "phone": "02-2204-6600",
-      "note": "8세부터라 초2(8세) 수강 가능. 성인 5레인 + 유아풀.",
-      "recommended": false
-    },
-    {
-      "id": "seoulsup-tue",
-      "district": "성동구",
-      "facility": "서울숲복합문화체육센터",
-      "operator": "성동구도시관리공단",
-      "address": "서울 성동구 왕십리로11길 19",
-      "drive_min": 25,
-      "drive_km": 6.3,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "초등수영 (8~13세, 화·목)",
-      "type_label": "일반 그룹",
-      "schedule": "화·목 16:10 · 17:10 (50분)",
-      "age": "8~13세",
-      "capacity": "50명(반별)",
-      "fee": 17500,
-      "fee_text": "월 17,500원",
-      "url": "https://sports.happysd.or.kr/fmcs/441",
-      "phone": "02-2204-6600",
-      "note": "이 목록에서 가장 저렴한 반(주 2회 17,500원). 자차 25분이라 이동 부담은 있어요.",
-      "recommended": true
-    },
-    {
-      "id": "seoulsup-sat",
-      "district": "성동구",
-      "facility": "서울숲복합문화체육센터",
-      "operator": "성동구도시관리공단",
-      "address": "서울 성동구 왕십리로11길 19",
-      "drive_min": 25,
-      "drive_km": 6.3,
-      "group_type": "small",
-      "day_type": "weekend",
-      "title": "토요 어린이 1:6 소그룹 (8~10세)",
-      "type_label": "1:6 소그룹 (주말)",
-      "schedule": "토 13·14·15·16시 (8~10세 반은 14·15·16시)",
-      "age": "8~10세",
-      "capacity": "6명(반별)",
-      "fee": 70000,
-      "fee_text": "월 70,000원",
-      "url": "https://sports.happysd.or.kr/fmcs/441",
-      "phone": "02-2204-6600",
-      "note": "11~13세 반은 14·15시, 8~10세 반은 14·15·16시에 따로 운영돼요(2026-12-09 공식 안내).",
-      "recommended": false
-    },
-    {
-      "id": "sd-youth-weekday",
-      "district": "성동구",
-      "facility": "시립성동청소년센터",
-      "operator": "(재)서울가톨릭청소년회 (시립)",
-      "address": "서울 성동구 고산자로 260 (행당동)",
-      "drive_min": 29,
-      "drive_km": 7.5,
-      "group_type": "small",
-      "day_type": "weekday",
-      "title": "평일 1:5 소그룹 (월·수 / 화·목)",
-      "type_label": "1:5 소그룹",
-      "schedule": "월·수 또는 화·목 15:00~18:00 사이 (50분)",
-      "age": "6세~초2 / 초등 (반별)",
-      "capacity": "5명(반별)",
-      "fee": 110000,
-      "fee_text": "월 110,000원",
-      "url": "https://online130.youth.seoul.kr/center_index.php?center_id=130",
-      "phone": "02-2296-4062",
-      "note": "시립이라 성동구민 우선이 없어요. 6세~초2 반과 초등 반이 나뉘어 있어요.",
-      "recommended": false
-    },
-    {
-      "id": "sd-youth-sat100",
-      "district": "성동구",
-      "facility": "시립성동청소년센터",
-      "operator": "(재)서울가톨릭청소년회 (시립)",
-      "address": "서울 성동구 고산자로 260 (행당동)",
-      "drive_min": 29,
-      "drive_km": 7.5,
-      "group_type": "small",
-      "day_type": "weekend",
-      "title": "토요 초등 1:5 소그룹 (100분)",
-      "type_label": "1:5 소그룹 (주말)",
-      "schedule": "토 09:00 · 13:00 · 16:00 (100분)",
-      "age": "초등학생",
-      "capacity": "5명(반별)",
-      "fee": 110000,
-      "fee_text": "월 110,000원",
-      "url": "https://online130.youth.seoul.go.kr/center_index.php?center_id=130",
-      "phone": "02-2296-4062",
-      "note": "100분 수업으로 50분 수업보다 물에서 보내는 시간이 두 배예요(50분 수영 + 10분 휴식 운영).",
-      "recommended": false
-    },
-    {
-      "id": "sd-youth-sat50",
-      "district": "성동구",
-      "facility": "시립성동청소년센터",
-      "operator": "(재)서울가톨릭청소년회 (시립)",
-      "address": "서울 성동구 고산자로 260 (행당동)",
-      "drive_min": 29,
-      "drive_km": 7.5,
-      "group_type": "small",
-      "day_type": "weekend",
-      "title": "토요 초등 1:5 소그룹 (50분)",
-      "type_label": "1:5 소그룹 (주말)",
-      "schedule": "토 13:00 · 14:00 (50분)",
-      "age": "초등~고등",
-      "capacity": "5명(반별)",
-      "fee": 70000,
-      "fee_text": "월 70,000원",
-      "url": "https://online130.youth.seoul.kr/center_index.php?center_id=130",
-      "phone": "02-2296-4062",
-      "note": "100분반과 같은 1:5 소그룹인데 50분이라 70,000원이에요.",
-      "recommended": false
-    },
-    {
-      "id": "majang",
-      "district": "성동구",
-      "facility": "마장국민체육센터",
-      "operator": "성동구도시관리공단",
-      "address": "서울 성동구 마조로11길 6 (마장동)",
-      "drive_min": 26,
-      "drive_km": 7.1,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "초등수영 (월~금 16시)",
-      "type_label": "일반 그룹",
-      "schedule": "월~금 16:00 (50분 · 주 5회)",
-      "age": "초등학생",
-      "capacity": "30명",
-      "fee": 38300,
-      "fee_text": "월 38,300원",
-      "url": "https://sports.happysd.or.kr/fmcs/97",
-      "phone": "02-2204-7640",
-      "note": "주 5회 38,300원이라 회당으로 보면 가장 싸요. 매일 다닐 수 있을 때 유리해요.",
-      "recommended": false
-    },
-    {
-      "id": "jungnang-mon",
-      "district": "중랑구",
-      "facility": "중랑문화체육관",
-      "operator": "중랑구시설관리공단",
-      "address": "서울 중랑구 사가정로72길 47 (면목동)",
-      "drive_min": 18,
-      "drive_km": 5.6,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이 수영 (월·수·금 16~18시)",
-      "type_label": "일반 그룹",
-      "schedule": "월·수·금 16:00 · 17:00 · 18:00 (50분)",
-      "age": "초등학생",
-      "capacity": "80명",
-      "fee": 30000,
-      "fee_text": "월 30,000원",
-      "url": "https://www.jungnangimc.or.kr/",
-      "phone": "",
-      "note": "정원 80명 대규모 반. 첫 시간에 기초·초급·중급·고급으로 반 편성해요.",
-      "recommended": false
-    },
-    {
-      "id": "jungnang-small",
-      "district": "중랑구",
-      "facility": "중랑문화체육관",
-      "operator": "중랑구시설관리공단",
-      "address": "서울 중랑구 사가정로72길 47 (면목동)",
-      "drive_min": 18,
-      "drive_km": 5.6,
-      "group_type": "small",
-      "day_type": "weekday",
-      "title": "평일 소그룹 (화·목)",
-      "type_label": "소그룹",
-      "schedule": "화·목 15:00~18:00 사이",
-      "age": "초등학생",
-      "capacity": "미확인",
-      "fee": 99500,
-      "fee_text": "월 99,500원",
-      "url": "https://www.jungnangimc.or.kr/",
-      "phone": "",
-      "note": "평일 소그룹은 화·목 운영이에요.",
-      "recommended": false
-    },
-    {
-      "id": "jungnang-sat",
-      "district": "중랑구",
-      "facility": "중랑문화체육관",
-      "operator": "중랑구시설관리공단",
-      "address": "서울 중랑구 사가정로72길 47 (면목동)",
-      "drive_min": 18,
-      "drive_km": 5.6,
-      "group_type": "small",
-      "day_type": "weekend",
-      "title": "토요 소그룹 (08시·09시)",
-      "type_label": "소그룹 (주말)",
-      "schedule": "토 08:00 · 09:00",
-      "age": "초등학생",
-      "capacity": "미확인",
-      "fee": 49700,
-      "fee_text": "월 49,700원",
-      "url": "https://www.jungnangimc.or.kr/",
-      "phone": "",
-      "note": "아침 8·9시 토요 소그룹이라 다른 일정과 겹치지 않아요.",
-      "recommended": false
-    },
-    {
-      "id": "guri-w2",
-      "district": "구리시",
-      "facility": "구리시주민편익시설",
-      "operator": "구리시",
-      "address": "경기 구리시 왕숙천로 49 (토평동)",
-      "drive_min": 18,
-      "drive_km": 8.9,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이반 주2회 (관외 50% 할증)",
-      "type_label": "일반 그룹",
-      "schedule": "화·목 16:00 · 17:00 (주 2회 · 50분)",
-      "age": "초등학생",
-      "capacity": "반별 상이",
-      "fee": 33000,
-      "fee_text": "월 33,000원 (관외)",
-      "url": "http://www.gurisp.kr/sub/guidance/swimming_pool.aspx",
-      "phone": "031-558-3301",
-      "note": "구리시민은 22,000원이지만 광장동 거주자는 관외 50% 할증으로 33,000원이에요. 접수는 지하 1층 종합안내 방문.",
-      "recommended": false
-    },
-    {
-      "id": "guri-w3",
-      "district": "구리시",
-      "facility": "구리시주민편익시설",
-      "operator": "구리시",
-      "address": "경기 구리시 왕숙천로 49 (토평동)",
-      "drive_min": 18,
-      "drive_km": 8.9,
-      "group_type": "general",
-      "day_type": "weekday",
-      "title": "어린이반 주3회 (관외 50% 할증)",
-      "type_label": "일반 그룹",
-      "schedule": "월·수·금 16:00 · 17:00 (주 3회 · 50분)",
-      "age": "초등학생",
-      "capacity": "반별 상이",
-      "fee": 49500,
-      "fee_text": "월 49,500원 (관외)",
-      "url": "http://www.gurisp.kr/sub/guidance/swimming_pool.aspx",
-      "phone": "031-558-3301",
-      "note": "구리시민 33,000원 → 관외 49,500원. 주 3회로는 광진·성동보다 비싸요.",
+      "note": "월·수·금 132,000원, 화·목 100,000원이에요. 별도 관람석은 없어요.",
       "recommended": false
     }
   ],
@@ -807,65 +279,14 @@
       "facility": "시립광진청소년센터",
       "district": "광진구",
       "note": "수영장을 운영하지 않아요. 생활체육·문화강좌만 운영."
-    },
-    {
-      "facility": "시립강동청소년센터",
-      "district": "강동구",
-      "note": "수영장을 운영하지 않아요."
-    },
-    {
-      "facility": "송파청소년센터",
-      "district": "송파구",
-      "note": "수영장을 운영하지 않아요."
     }
   ],
-  "needs_check": [
-    {
-      "facility": "서울곰두리체육센터",
-      "district": "송파구 · 자차 29분",
-      "note": "수영장은 운영하지만 어린이반 구성·수강료가 접수 화면에서 확인되지 않았어요. 신규는 매월 23일 06:00 선착순(온라인·방문). 02-404-6240"
-    },
-    {
-      "facility": "성동구민종합체육센터 · 열린금호교육문화관",
-      "district": "성동구",
-      "note": "학기제 어린이수영단(학기당 520,000원)과 소그룹을 운영해요. 학기 단위 모집이라 월 비교가 어려워 표에서 뺐어요. 02-2204-7600"
-    },
-    {
-      "facility": "구리시멀티스포츠센터 · 검배체육문화센터",
-      "district": "구리시",
-      "note": "관외거주자는 200% 할증되고, 구리시민 추첨 후 27일 잔여석 접수라 실제 수강료 확인이 필요해요."
-    }
-  ],
+  "needs_check": [],
   "registration_days": [
     {
-      "district": "광진구",
-      "rule": "재등록 15~21 · 구민 22~24 10:00 · 누구나 25~",
-      "detail": "광진구민체육센터·중곡문화체육센터·광진문화예술회관이 모두 같은 규칙이에요."
-    },
-    {
-      "district": "강동구",
-      "rule": "어린이·소그룹 수영은 선착순 (성인·아쿠아만 추첨)",
-      "detail": "온조대왕은 12월 구민 23일 11:00·타구민 24일 11:00. 고덕·천호·구민회관·강일·유소년은 구민 25일경 10:00·타구민 26일경 10:00으로 센터·월별 공지 확인이 필요해요."
-    },
-    {
-      "district": "송파구",
-      "rule": "올림픽 27일 00:10 / 체육문화회관 구민 21일 13:00·타구민 22일 / 곰두리 23일 06:00",
-      "detail": "올림픽수영장은 타구민 차별 없이 같은 날(27일 00:10) 접수해요."
-    },
-    {
-      "district": "성동구",
-      "rule": "재등록 15~20 · 구민 21~22 · 타구민 23~",
-      "detail": "서울숲 07:30, 마장 08:30, 열린금호 09:00. 시립성동청소년센터는 구민 구분이 없어요."
-    },
-    {
-      "district": "중랑구",
-      "rule": "재등록 18~23 07:00 · 구민 24일 09:00 · 타구민 25일 07:00~익월 10일",
-      "detail": "구민 접수일이 주말·공휴일이면 다음 날로 밀려요."
-    },
-    {
-      "district": "구리시",
-      "rule": "주민편익 재등록 19~25·신규 18일~ 방문 / 멀티·검배 구민 추첨 22~24·타구민 27일 06:00~",
-      "detail": "관외거주자는 주민편익 50%, 멀티·검배 200% 할증돼요."
+      "district": "광진구시설관리공단 3곳 공통",
+      "rule": "재등록 15~21일 · 광진구민 우선 22~24일(첫날 10:00~) · 누구나 25일~",
+      "detail": "광진구민체육센터·중곡문화체육센터·광진문화예술회관 동일. 어린이 강좌는 아이 명의로 가입 후 마이페이지에서 거주지 인증을 먼저 해야 22일 10:00에 신청할 수 있어요."
     }
   ],
   "facility_reg": {
@@ -873,252 +294,36 @@
       "renew": "매월 15~21일",
       "local": "매월 22~24일 (첫날 10:00~)",
       "outer": "매월 25일~",
-      "note": "광진구민 우선 접수. 25일부터는 타지역도 신청할 수 있어요."
+      "note": "광진구민 우선 접수. 지하 1층 관람석 있음."
     },
     "중곡문화체육센터": {
       "renew": "매월 15~21일",
       "local": "매월 22~24일 (첫날 10:00~)",
       "outer": "매월 25일~",
-      "note": "광진구민 우선 접수. 25일부터는 타지역도 신청할 수 있어요."
+      "note": "광진구민 우선 접수. 보호자 관람석 있음 (12/15까지 임시 휴관)."
     },
     "광진문화예술회관": {
       "renew": "매월 15~21일",
       "local": "매월 22~24일 (첫날 10:00~)",
       "outer": "매월 25일~",
-      "note": "광진구민 우선 접수. 25일부터는 타지역도 신청할 수 있어요."
-    },
-    "천호어울림수영장": {
-      "renew": "센터 공지 확인",
-      "local": "매월 25일경 10:00",
-      "outer": "매월 26일경 10:00",
-      "note": "어린이·소그룹 수영은 선착순(성인·아쿠아만 추첨)."
-    },
-    "고덕어울림수영장": {
-      "renew": "센터 공지 확인",
-      "local": "매월 25일경 10:00",
-      "outer": "매월 26일경 10:00",
-      "note": "어린이·소그룹 수영은 선착순(성인·아쿠아만 추첨). 센터·월별 공지 확인이 필요해요."
-    },
-    "강동구민회관": {
-      "renew": "센터 공지 확인",
-      "local": "매월 25일경 10:00",
-      "outer": "매월 26일경 10:00",
-      "note": "어린이·소그룹 수영은 선착순(성인·아쿠아만 추첨)."
-    },
-    "온조대왕문화체육관": {
-      "renew": "매월 14~21일",
-      "local": "12월 23일(수) 11:00",
-      "outer": "12월 24일(목) 11:00",
-      "note": "12월 기준 일정. 어린이·소그룹 수영은 선착순이에요. 다음 달은 센터 공지 확인."
-    },
-    "강일구민체육센터": {
-      "renew": "센터 공지 확인",
-      "local": "매월 25일경 10:00",
-      "outer": "매월 26일경 10:00",
-      "note": "어린이·소그룹 수영은 선착순(성인·아쿠아만 추첨)."
-    },
-    "강동유소년스포츠센터": {
-      "renew": "센터 공지 확인",
-      "local": "매월 25일경 10:00",
-      "outer": "매월 26일경 10:00",
-      "note": "어린이·소그룹 수영은 선착순(성인·아쿠아만 추첨)."
-    },
-    "올림픽수영장": {
-      "renew": "매월 20~26일",
-      "local": "매월 27일 00:10~ (구분 없음)",
-      "outer": "매월 27일 00:10~ (구분 없음)",
-      "note": "타구민 차별 없이 같은 날 접수해요. 신규회원 입회비 초·중고생 5,000원 별도."
-    },
-    "송파구체육문화회관": {
-      "renew": "매월 16~20일 06:00",
-      "local": "매월 21일 13:00~",
-      "outer": "매월 22일 00:00~",
-      "note": ""
-    },
-    "서울곰두리체육센터": {
-      "renew": "매월 16~22일 06:00",
-      "local": "매월 23일 06:00~ (구분 없음)",
-      "outer": "매월 23일 06:00~ (구분 없음)",
-      "note": "관내·관외 구분 없이 선착순이에요."
-    },
-    "서울숲복합문화체육센터": {
-      "renew": "매월 15~20일 07:00",
-      "local": "매월 21~22일 07:30",
-      "outer": "매월 23일~ 07:30",
-      "note": "성동구민 우선 등록 뒤 23일부터 타구민도 신청할 수 있어요."
-    },
-    "마장국민체육센터": {
-      "renew": "매월 15~20일 07:00",
-      "local": "매월 21~22일 08:30",
-      "outer": "매월 23일~ 08:30",
-      "note": "성동구민 우선 등록 뒤 23일부터 타구민도 신청할 수 있어요."
-    },
-    "성동구민종합체육센터 · 열린금호교육문화관": {
-      "renew": "매월 15~20일 07:00",
-      "local": "매월 21~22일 09:00",
-      "outer": "매월 23일~ 09:00",
-      "note": "성동구민 우선 등록 뒤 23일부터 타구민도 신청할 수 있어요."
-    },
-    "시립성동청소년센터": {
-      "renew": "매월 15일부터",
-      "local": "구분 없음 (누구나)",
-      "outer": "구분 없음 (누구나)",
-      "note": "신규는 매월 공지 일정에 선착순."
-    },
-    "중랑문화체육관": {
-      "renew": "매월 18~23일 07:00",
-      "local": "매월 24일 09:00 (주말·공휴일이면 익일)",
-      "outer": "매월 25일 07:00~익월 10일",
-      "note": ""
-    },
-    "구리시주민편익시설": {
-      "renew": "매월 19~25일",
-      "local": "신규 매월 18일~말일 (방문 선착순)",
-      "outer": "신규 매월 18일~말일 (방문 선착순)",
-      "note": ""
-    },
-    "구리시멀티스포츠센터 · 검배체육문화센터": {
-      "renew": "매월 15~19일",
-      "local": "매월 22~24일 (시민 추첨)",
-      "outer": "매월 27일 06:00~말일 (잔여 선착순)",
-      "note": "관외거주자는 200% 할증돼요."
+      "note": "광진구민 우선 접수. 별도 관람석 없음."
     }
   },
   "dec_events": [
     {
-      "date": "2026-12-14",
-      "kind": "renew",
-      "text": "온조대왕문화체육관 재등록 시작"
-    },
-    {
       "date": "2026-12-15",
       "kind": "renew",
-      "text": "광진 3곳(광진구민·중곡·광진문예) 재등록 시작"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "renew",
-      "text": "성동 구립 3곳(서울숲·마장·열린금호) 재등록 07:00"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "renew",
-      "text": "시립성동청소년센터 재등록 시작 (구분 없음)"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "renew",
-      "text": "구리 멀티·검배 재등록 시작"
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "renew",
-      "text": "송파구체육문화회관 재등록 06:00"
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "renew",
-      "text": "서울곰두리체육센터 재등록 06:00"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "renew",
-      "text": "중랑문화체육관 재등록 07:00"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "all",
-      "text": "구리시주민편익시설 신규 접수 시작 (관내·관외, 방문)"
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "renew",
-      "text": "구리시주민편익시설 재등록 시작 (19~25일)"
-    },
-    {
-      "date": "2026-12-20",
-      "kind": "renew",
-      "text": "올림픽수영장 재등록 시작 (20~26일)"
-    },
-    {
-      "date": "2026-12-21",
-      "kind": "local",
-      "text": "광진 3곳 광진구민 접수 10:00"
-    },
-    {
-      "date": "2026-12-21",
-      "kind": "local",
-      "text": "성동 구립 3곳 성동구민 접수 (서울숲 07:30·마장 08:30·열린금호 09:00)"
-    },
-    {
-      "date": "2026-12-21",
-      "kind": "local",
-      "text": "송파구체육문화회관 송파구민 13:00"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "outer",
-      "text": "송파구체육문화회관 타구민 00:00"
+      "text": "광진 3곳(광진구민·중곡·광진문예) 기존회원 재등록 시작 (15~21일)"
     },
     {
       "date": "2026-12-22",
       "kind": "local",
-      "text": "구리 멀티·검배 구리시민 추첨 22~24일"
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "local",
-      "text": "온조대왕문화체육관 강동구민 11:00"
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "all",
-      "text": "서울곰두리체육센터 신규 06:00 (구분 없음)"
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "outer",
-      "text": "성동 구립 3곳 타구민 접수 시작"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "outer",
-      "text": "온조대왕문화체육관 타구민 11:00"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "local",
-      "text": "중랑문화체육관 중랑구민 09:00"
+      "text": "광진 3곳 광진구민 우선접수 시작 10:00 (22~24일, 거주지 인증 필수)"
     },
     {
       "date": "2026-12-25",
       "kind": "outer",
-      "text": "광진 3곳 누구나 접수 시작"
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "local",
-      "text": "강동 일반 4곳(고덕·구민회관·강일·유소년) 구민 10:00경"
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "outer",
-      "text": "중랑문화체육관 타구민 07:00~"
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "outer",
-      "text": "강동 일반 4곳 타구민 10:00경"
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "all",
-      "text": "올림픽수영장 신규 00:10 (구분 없음)"
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "outer",
-      "text": "구리 멀티·검배 관외 잔여 06:00~"
+      "text": "광진 3곳 전체(타구민 포함) 신규 접수 시작"
     }
   ]
 }

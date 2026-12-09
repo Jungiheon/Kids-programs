@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>어린이 수영 구립·시립 강좌 비교 · 광장동</title>
-<meta name="description" content="광장동 기준 자차 30분 안밖 구립·시립·공공 수영장의 어린이 수영 강좌를 지역·수업 형태·가격·이동 시간·재등록/관내/관외 접수일로 비교합니다. 광진·강동·송파·성동·중랑·구리.">
+<title>광진구 어린이 수영 강좌 비교 · 광장동</title>
+<meta name="description" content="광장동 기준 광진구 공공 수영장(광진구민체육센터·중곡문화체육센터·광진문화예술회관)의 어린이 수영 강좌·소그룹·주말반과 재등록/구민/일반 접수일을 비교합니다.">
 <meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -187,34 +187,31 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <div class="eyebrow">🏊 구립 · 시립 · 공공 수영장</div>
-    <h1>어린이 수영 강좌 비교</h1>
-    <p class="sub">광장동 기준 자차 30분 안밖 · 초등 2학년(2018년생) 기준</p>
+    <div class="eyebrow">🏊 광진구 공공 수영장 3곳</div>
+    <h1>광진구 어린이 수영 강좌 비교</h1>
+    <p class="sub">광장동 기준 자차 이동 · 초등 2학년(2018년생) 기준</p>
     <div class="meta">
-      <span id="updated">2026-12-09 기준</span>
+      <span id="updated">2026-12-10 기준</span>
       <span class="dot">·</span>
       <span>차량 이동 시간은 광장동 출발 기준</span>
     </div>
   </header>
 
   <div class="tip-box" id="tipBox">
-    <div class="row"><div class="k">가장 가까운</div><div class="v"><b>광진구민체육센터</b> 화·목반 <b>월 22,000원</b> · 자차 3분</div></div>
-    <div class="row"><div class="k">가장 저렴</div><div class="v"><b>서울숲복합문화체육센터</b> 초등 화·목반 <b>월 17,500원</b> · 자차 25분</div></div>
-    <div class="row"><div class="k">주말반</div><div class="v"><b>광진문화예술회관</b> 토요 어린이 수영 <b>월 33,000원</b> · 자차 18분</div></div>
-    <div class="row"><div class="k">소그룹</div><div class="v"><b>시립성동청소년센터</b> 토요 1:5 <b>70,000~110,000원</b> · 구민 제한 없음</div></div>
+    <div class="row"><div class="k">가장 가까운</div><div class="v"><b>광진구민체육센터</b> 화·목반 <b>월 22,000원</b> · 자차 3분 (관람석 있음)</div></div>
+    <div class="row"><div class="k">소그룹</div><div class="v"><b>광진 3곳 평일 1:6 소그룹</b> 월 <b>100,000~132,000원</b></div></div>
+    <div class="row"><div class="k">토요·중급</div><div class="v"><b>광진문화예술회관</b> 토 11·13시 중급·상급 <b>월 33,000원</b> (정원 15명 · 관람석 없음)</div></div>
+    <div class="row"><div class="k">토요·관람</div><div class="v"><b>중곡문화체육센터</b> 토 11·12시 <b>월 90,000원</b> (정원 15명 · 관람석 있음 · 12/15까지 휴관)</div></div>
     <a class="jump" href="#calendar">12월 접수 달력 · 다가오는 접수일 보기 ↓</a>
   </div>
 
   <div class="bar">
     <div class="seg" id="distSeg">
-      <span class="lbl">지역</span>
-      <button data-dist="all" class="active">전체</button>
-      <button data-dist="광진구">광진</button>
-      <button data-dist="강동구">강동</button>
-      <button data-dist="송파구">송파</button>
-      <button data-dist="성동구">성동</button>
-      <button data-dist="중랑구">중랑</button>
-      <button data-dist="구리시">구리</button>
+      <span class="lbl">시설</span>
+      <button data-dist="all" class="active">광진 전체</button>
+      <button data-dist="광진구민체육센터">광진구민</button>
+      <button data-dist="중곡문화체육센터">중곡문화</button>
+      <button data-dist="광진문화예술회관">광진문예</button>
     </div>
     <div class="seg pick" id="formSeg">
       <span class="lbl">형태</span>
@@ -266,13 +263,13 @@
     <div class="ref-list" id="noPoolList"></div>
   </div>
 
-  <div class="ref-sec">
+  <div class="ref-sec" id="checkSec" style="display:none">
     <h3>반·요금 확인이 더 필요한 시설</h3>
     <div class="ref-list" id="checkList"></div>
   </div>
 
   <footer class="foot">
-    수강료·시간·정원은 2026-12-09 공식 안내 기준이며, 달마다 반 편성과 요금이 바뀔 수 있어요.
+    수강료·시간·정원은 2026-12-10 공식 안내 기준이며, 달마다 반 편성과 요금이 바뀔 수 있어요.
     신청 전 각 시설 접수 화면에서 최신 공지를 확인하세요. 아이 이름·생년월일은 넣지 않고 '초2 · 광장동' 기준만 표시합니다.
   </footer>
 </div>
@@ -295,7 +292,7 @@ function matchesPrice(fee){
 
 function filtered(){
   return DATA.programs.filter(p => {
-    if(state.dist !== 'all' && p.district !== state.dist) return false;
+    if(state.dist !== 'all' && p.facility !== state.dist) return false;
     if(state.form === 'general' && p.group_type !== 'general') return false;
     if(state.form === 'small' && p.group_type !== 'small') return false;
     if(state.form === 'weekend' && !(p.day_type === 'weekend' || p.day_type === 'both')) return false;
@@ -458,16 +455,20 @@ fetch('./data.json?v=' + Date.now())
         <span>${x.note}</span>
       </div>
     `).join('');
-    document.getElementById('checkList').innerHTML = d.needs_check.map(x => {
-      const r = (d.facility_reg || {})[x.facility] || {};
-      return `
-      <div class="ref-item">
-        <strong>${x.facility} · ${x.district}</strong>
-        <span>${x.note}</span>
-        ${r.local ? `<span class="rule">재등록 ${r.renew} · 관내 ${r.local} · 관외 ${r.outer}</span>` : ''}
-      </div>
-    `;
-    }).join('');
+    const checkItems = d.needs_check || [];
+    if(checkItems.length){
+      document.getElementById('checkSec').style.display = '';
+      document.getElementById('checkList').innerHTML = checkItems.map(x => {
+        const r = (d.facility_reg || {})[x.facility] || {};
+        return `
+        <div class="ref-item">
+          <strong>${x.facility} · ${x.district}</strong>
+          <span>${x.note}</span>
+          ${r.local ? `<span class="rule">재등록 ${r.renew} · 관내 ${r.local} · 관외 ${r.outer}</span>` : ''}
+        </div>
+      `;
+      }).join('');
+    }
     renderCalendar();
     render();
   })
