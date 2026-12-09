@@ -5,7 +5,7 @@
   "summary": {
     "closest_cheap": "광진구민체육센터 화·목반 월 22,000원 · 자차 3분 (관람석 있음)",
     "small_group": "광진 3곳 평일 1:6 소그룹 월 100,000~132,000원",
-    "weekend": "광진문화예술회관 토요 어린이 수영 월 33,000원 (11·13시 중급·상급, 정원 15명 · 관람석 없음)",
+    "weekend": "광진구민체육센터 토요 어린이 수영 월 33,000원 (11·13시 중급·상급, 정원 15명 · 자차 3분 · 관람석 있음)",
     "weekend_junggok": "중곡문화체육센터 토요수영 월 90,000원 (11·12시, 정원 15명 · 관람석 있음 · 12/15까지 휴관)"
   },
   "programs": [
@@ -51,6 +51,28 @@
       "url": "https://booking.gwangjin.or.kr/fmcs/49",
       "phone": "02-2049-4800",
       "note": "자차 3분 · 월 22,000원. 지하 1층 관람석에서 내려다볼 수 있어요.",
+      "recommended": true
+    },
+    {
+      "id": "gj-gumin-sat",
+      "district": "광진구",
+      "facility": "광진구민체육센터",
+      "operator": "광진구시설관리공단",
+      "address": "서울 광진구 구천면로 14 (광장동)",
+      "drive_min": 3,
+      "drive_km": 0.8,
+      "group_type": "general",
+      "day_type": "weekend",
+      "title": "[특화] 토요 어린이 수영 (수준별 4개 반)",
+      "type_label": "주말반",
+      "schedule": "토 10:00·12:00(기초·초급) / 11:00·13:00(중급·상급)",
+      "age": "어린이(만 7~12세)",
+      "capacity": "15명(반별)",
+      "fee": 33000,
+      "fee_text": "월 33,000원",
+      "url": "https://booking.gwangjin.or.kr/fmcs/2",
+      "phone": "02-2049-4800",
+      "note": "자차 3분 · 지하 1층 관람석 있음! 중급·상급은 평영·접영 위주 강습이고 특화 강좌라 할인은 미적용돼요.",
       "recommended": true
     },
     {
