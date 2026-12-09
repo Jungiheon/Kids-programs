@@ -309,7 +309,7 @@
       "type_label": "소그룹 (주말)",
       "schedule": "토요일 (정확한 시간은 접수 화면 확인)",
       "age": "초등학생",
-      "capacity": "소그룹",
+      "capacity": "정원 확인",
       "fee": 57200,
       "fee_text": "월 57,200원",
       "url": "https://sugang.igangdong.or.kr/",
@@ -446,7 +446,7 @@
       "fee_text": "월 55,000원",
       "url": "https://www.ksponco.or.kr/sports/courses/158?mid=a50101000000",
       "phone": "02-2180-3743",
-      "note": "88올림픽 50m 국제규격 풀. 신규회원 입회비 초·중고생 5,000원이 따로 있어요.",
+      "note": "88올림픽 50m 국제규격 풀.",
       "recommended": false
     },
     {
@@ -529,7 +529,7 @@
       "type_label": "주말반",
       "schedule": "토 09:00 · 10:00 (50분)",
       "age": "초등학생 (유아풀반 초1~3)",
-      "capacity": "반별 7~13명",
+      "capacity": "7~13명(반별)",
       "fee": 60000,
       "fee_text": "월 60,000원",
       "url": "https://www.esongpa.or.kr/",
@@ -551,12 +551,12 @@
       "type_label": "일반 그룹",
       "schedule": "월·수·금 16:10 · 17:10 (50분)",
       "age": "8~13세",
-      "capacity": "반별 50명",
+      "capacity": "50명(반별)",
       "fee": 26500,
       "fee_text": "월 26,500원",
       "url": "https://sports.happysd.or.kr/fmcs/441",
       "phone": "02-2204-6600",
-      "note": "8세부터라 이헌이(8세) 수강 가능. 성인 5레인 + 유아풀.",
+      "note": "8세부터라 초2(8세) 수강 가능. 성인 5레인 + 유아풀.",
       "recommended": false
     },
     {
@@ -573,7 +573,7 @@
       "type_label": "일반 그룹",
       "schedule": "화·목 16:10 · 17:10 (50분)",
       "age": "8~13세",
-      "capacity": "반별 50명",
+      "capacity": "50명(반별)",
       "fee": 17500,
       "fee_text": "월 17,500원",
       "url": "https://sports.happysd.or.kr/fmcs/441",
@@ -595,7 +595,7 @@
       "type_label": "1:6 소그룹 (주말)",
       "schedule": "토 13·14·15·16시 (8~10세 반은 14·15·16시)",
       "age": "8~10세",
-      "capacity": "반별 6명",
+      "capacity": "6명(반별)",
       "fee": 70000,
       "fee_text": "월 70,000원",
       "url": "https://sports.happysd.or.kr/fmcs/441",
@@ -617,7 +617,7 @@
       "type_label": "1:5 소그룹",
       "schedule": "월·수 또는 화·목 15:00~18:00 사이 (50분)",
       "age": "6세~초2 / 초등 (반별)",
-      "capacity": "반별 5명",
+      "capacity": "5명(반별)",
       "fee": 110000,
       "fee_text": "월 110,000원",
       "url": "https://online130.youth.seoul.kr/center_index.php?center_id=130",
@@ -639,7 +639,7 @@
       "type_label": "1:5 소그룹 (주말)",
       "schedule": "토 09:00 · 13:00 · 16:00 (100분)",
       "age": "초등학생",
-      "capacity": "반별 5명",
+      "capacity": "5명(반별)",
       "fee": 110000,
       "fee_text": "월 110,000원",
       "url": "https://online130.youth.seoul.go.kr/center_index.php?center_id=130",
@@ -661,7 +661,7 @@
       "type_label": "1:5 소그룹 (주말)",
       "schedule": "토 13:00 · 14:00 (50분)",
       "age": "초등~고등",
-      "capacity": "반별 5명",
+      "capacity": "5명(반별)",
       "fee": 70000,
       "fee_text": "월 70,000원",
       "url": "https://online130.youth.seoul.kr/center_index.php?center_id=130",
@@ -727,7 +727,7 @@
       "type_label": "소그룹",
       "schedule": "화·목 15:00~18:00 사이",
       "age": "초등학생",
-      "capacity": "소그룹",
+      "capacity": "정원 확인",
       "fee": 99500,
       "fee_text": "월 99,500원",
       "url": "https://www.jungnangimc.or.kr/",
@@ -749,7 +749,7 @@
       "type_label": "소그룹 (주말)",
       "schedule": "토 08:00 · 09:00",
       "age": "초등학생",
-      "capacity": "소그룹",
+      "capacity": "정원 확인",
       "fee": 49700,
       "fee_text": "월 49,700원",
       "url": "https://www.jungnangimc.or.kr/",
@@ -891,7 +891,7 @@
       "renew": "센터 공지 확인",
       "local": "매월 25일경 10:00",
       "outer": "매월 26일경 10:00",
-      "note": "어린이·소그룹 수영은 선착순(성인·아쿠아만 추첨). 12/8 하자보수 휴장 공지가 있어 12월 일정은 수강시스템 공지 확인이 필요해요."
+      "note": "어린이·소그룹 수영은 선착순(성인·아쿠아만 추첨)."
     },
     "고덕어울림수영장": {
       "renew": "센터 공지 확인",
@@ -963,7 +963,7 @@
       "renew": "매월 15일부터",
       "local": "구분 없음 (누구나)",
       "outer": "구분 없음 (누구나)",
-      "note": "시립이라 구민 우선이 없어요. 신규는 매월 공지 일정에 선착순."
+      "note": "신규는 매월 공지 일정에 선착순."
     },
     "중랑문화체육관": {
       "renew": "매월 18~23일 07:00",
@@ -975,7 +975,7 @@
       "renew": "매월 19~25일",
       "local": "신규 매월 18일~말일 (방문 선착순)",
       "outer": "신규 매월 18일~말일 (방문 선착순)",
-      "note": "관외거주자는 50% 할증. 지하 1층 종합안내에서 방문 접수해요."
+      "note": ""
     },
     "구리시멀티스포츠센터 · 검배체육문화센터": {
       "renew": "매월 15~19일",
