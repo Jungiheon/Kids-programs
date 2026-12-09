@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>어린이 구립·시립 테니스 강좌 · 광장동 근처</title>
+<meta name="description" content="광진구 광장동 기준 자차 25분 이내 구립·시립·공공 체육시설 어린이 테니스 및 매직테니스 강좌, 수강료, 요일, 접수 방법 비교.">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="테니스">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+  :root{
+    --ink:#14161a;
+    --muted:#6b7280;
+    --line:#e8eaee;
+    --bg:#f6f6f7;
+    --card:#fff;
+    --red:#e11d48;
+    --red-bg:#fdeef1;
+    --blue:#1d4ed8;
+    --blue-bg:#eef2ff;
+    --amber:#9a6700;
+    --amber-bg:#fff6e0;
+    --green:#0f7a4a;
+    --green-bg:#e8f5ee;
+    --chip:#f1f2f4;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px;line-height:1.45;
+    padding-bottom:calc(36px + env(safe-area-inset-bottom));
+    overflow-x:hidden;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 12px}
+
+  header.top{padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:4px}
+  header.top .eyebrow{
+    display:flex;align-items:center;gap:6px;
+    font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--green);
+  }
+  header.top h1{margin:2px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em}
+  header.top .sub{margin:4px 0 0;font-size:13px;color:#3d424b;font-weight:600}
+  header.top .meta{
+    margin:5px 0 0;font-size:12.5px;color:var(--muted);
+    display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;
+  }
+  header.top .meta .dot{color:#c9ced6}
+
+  .tip-box{
+    margin:10px 0 0;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:12px 14px;font-size:13px;color:#2b3038;
+  }
+  .tip-box strong{color:var(--ink)}
+  .tip-box .hl{color:var(--green);font-weight:700}
+
+  .bar{
+    position:sticky;top:0;z-index:30;
+    background:rgba(246,246,247,.97);
+    backdrop-filter:saturate(180%) blur(8px);
+    -webkit-backdrop-filter:saturate(180%) blur(8px);
+    border-bottom:1px solid var(--line);
+    padding:8px 12px 8px;margin:10px -12px 0;
+  }
+  .seg{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+  .seg::-webkit-scrollbar{display:none}
+  .seg + .seg{margin-top:6px}
+  .seg button{
+    flex:0 0 auto;font:inherit;font-size:13px;font-weight:700;
+    padding:7px 11px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;color:#3d424b;cursor:pointer;white-space:nowrap;
+  }
+  .seg button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .seg.sub button{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--chip);border-color:transparent}
+  .seg.sub button.active{background:var(--green);color:#fff}
+
+  .count-line{margin:12px 2px 8px;font-size:12.5px;color:var(--muted);font-weight:600;display:flex;justify-content:space-between;align-items:center}
+
+  .list{display:flex;flex-direction:column;gap:10px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 15px;box-shadow:0 1px 2px rgba(16,24,40,.03);
+  }
+  .card.rec{border-color:#b7e4cd}
+  .card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .badges{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+  .badge{
+    font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px;
+    background:var(--chip);color:#3d424b;white-space:nowrap;
+  }
+  .badge.group{background:var(--green-bg);color:var(--green)}
+  .badge.private{background:var(--blue-bg);color:var(--blue)}
+  .badge.inquiry{background:var(--amber-bg);color:var(--amber)}
+  .badge.rec{background:var(--red-bg);color:var(--red)}
+  .drive{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+
+  .card h2{margin:7px 0 2px;font-size:16.5px;font-weight:800;letter-spacing:-.015em}
+  .facility{font-size:13.5px;font-weight:700;color:#374151}
+  .facility span{color:var(--muted);font-weight:500;font-size:12.5px}
+
+  .price-row{
+    margin:10px 0 8px;padding:9px 11px;border-radius:10px;background:#f8fafc;
+    display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;
+  }
+  .price{font-size:17px;font-weight:800;color:var(--ink)}
+  .price.cheap{color:var(--green)}
+  .cap{font-size:12.5px;font-weight:600;color:#4b5563}
+
+  .details{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#374151}
+  .details .row{display:flex;gap:8px}
+  .details .lbl{flex:0 0 56px;color:var(--muted);font-weight:600}
+  .details .val{flex:1;min-width:0}
+
+  .note{margin:8px 0 0;font-size:12.5px;color:#4b5563;background:#f9fafb;padding:7px 10px;border-radius:8px}
+
+  .actions{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    font-size:13px;font-weight:700;padding:8px 12px;border-radius:9px;
+    text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  }
+  .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  .ref-sec{margin-top:22px}
+  .ref-sec h3{margin:0 2px 8px;font-size:14px;font-weight:800;color:#374151}
+  .ref-list{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 14px}
+  .ref-item{padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .ref-item:last-child{border-bottom:none}
+  .ref-item strong{display:block;font-size:13.5px;color:var(--ink)}
+  .ref-item span{color:var(--muted);font-size:12.5px}
+
+  .empty{padding:32px 16px;text-align:center;color:var(--muted);font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow">🎾 구립 · 시립 · 공공 체육시설</div>
+    <h1>어린이 테니스 강좌 비교</h1>
+    <p class="sub">광장동 기준 자차 25분 이내 · 초등 저학년(초2) 기준</p>
+    <div class="meta">
+      <span id="updated">2026-12-09 기준</span>
+      <span class="dot">·</span>
+      <span>차량 이동 TMAP 실시간 기준</span>
+    </div>
+  </header>
+
+  <div class="tip-box">
+    <div><span class="hl">핵심 요약</span> · 광진·구리·송파 구립센터엔 어린이 그룹반이 없고, <strong>강동구도시관리공단</strong>(강일·온조대왕·강동유소년·명일)에 <strong>월 44,000~69,300원</strong>대 반이 몰려 있어요.</div>
+    <div style="margin-top:4px"><strong>접수 팁</strong> · 강동구 시설은 매월 25일 강동구민 우선 후 <strong>매월 26일 09:00 타구민 온라인 선착순</strong>(1~10일은 잔여석 방문 수시접수)입니다.</div>
+  </div>
+
+  <div class="bar">
+    <div class="seg" id="catSeg">
+      <button data-cat="all" class="active">전체</button>
+      <button data-cat="group">그룹·소그룹 (추천)</button>
+      <button data-cat="private">1:1·2인 개인</button>
+      <button data-cat="inquiry">현장·코치 문의</button>
+    </div>
+    <div class="seg sub" id="daySeg">
+      <button data-day="all" class="active">요일 전체</button>
+      <button data-day="weekend">주말(토)</button>
+      <button data-day="weekday">평일</button>
+      <button data-dist="강동구">강동구만</button>
+    </div>
+  </div>
+
+  <div class="count-line">
+    <span id="countText">불러오는 중...</span>
+    <span id="sortHint">수강료 낮은 순</span>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <div class="ref-sec">
+    <h3>어린이 테니스 강좌가 없는 근처 구립·시립 시설 (헛걸음 방지)</h3>
+    <div class="ref-list" id="noKidsList"></div>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+let state = { cat: 'all', day: 'all', dist: 'all' };
+
+function catLabel(c){
+  if(c==='group') return ['group','그룹·소그룹'];
+  if(c==='private') return ['private','개인·복수'];
+  return ['inquiry','현장 문의'];
+}
+
+function render(){
+  if(!DATA) return;
+  const items = DATA.programs.filter(p => {
+    if(state.cat !== 'all' && p.category !== state.cat) return false;
+    if(state.day === 'weekend' && p.day_type !== 'weekend' && p.day_type !== 'both') return false;
+    if(state.day === 'weekday' && p.day_type !== 'weekday' && p.day_type !== 'both') return false;
+    if(state.dist !== 'all' && p.district !== state.dist) return false;
+    return true;
+  }).sort((a,b) => {
+    const fa = a.fee ?? 9999999;
+    const fb = b.fee ?? 9999999;
+    if(fa !== fb) return fa - fb;
+    return a.drive_min - b.drive_min;
+  });
+
+  document.getElementById('countText').textContent = `강좌 ${items.length}개`;
+  const listEl = document.getElementById('list');
+  if(!items.length){
+    listEl.innerHTML = '<div class="empty">조건에 맞는 강좌가 없어요. 필터를 바꿔 보세요.</div>';
+    return;
+  }
+
+  listEl.innerHTML = items.map(p => {
+    const [cls, clbl] = catLabel(p.category);
+    const cheap = p.fee && p.fee <= 70000;
+    const mapUrl = 'https://map.kakao.com/link/search/' + encodeURIComponent(p.facility);
+    return `
+      <article class="card ${p.recommended ? 'rec' : ''}">
+        <div class="card-head">
+          <div class="badges">
+            ${p.recommended ? '<span class="badge rec">추천</span>' : ''}
+            <span class="badge ${cls}">${p.type_label}</span>
+            <span class="badge">${p.district}</span>
+          </div>
+          <div class="drive">자차 약 ${p.drive_min}분 · ${p.drive_km}km</div>
+        </div>
+        <h2>${p.title}</h2>
+        <div class="facility">${p.facility} <span>· ${p.operator}</span></div>
+        <div class="price-row">
+          <div class="price ${cheap ? 'cheap' : ''}">${p.fee_text}</div>
+          <div class="cap">정원 ${p.capacity} · ${p.age}</div>
+        </div>
+        <div class="details">
+          <div class="row"><div class="lbl">일정</div><div class="val">${p.schedule}</div></div>
+          <div class="row"><div class="lbl">접수</div><div class="val">${p.registration}</div></div>
+          <div class="row"><div class="lbl">주소</div><div class="val">${p.address}</div></div>
+        </div>
+        ${p.note ? `<div class="note">${p.note}</div>` : ''}
+        <div class="actions">
+          <a class="btn primary" href="${p.url}" target="_blank" rel="noopener">예약·안내 보기</a>
+          <a class="btn" href="${mapUrl}" target="_blank" rel="noopener">카카오맵</a>
+          ${p.phone ? `<a class="btn" href="tel:${p.phone}">${p.phone}</a>` : ''}
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+document.getElementById('catSeg').addEventListener('click', e => {
+  const btn = e.target.closest('button[data-cat]');
+  if(!btn) return;
+  state.cat = btn.dataset.cat;
+  document.querySelectorAll('#catSeg button').forEach(b => b.classList.toggle('active', b===btn));
+  render();
+});
+
+document.getElementById('daySeg').addEventListener('click', e => {
+  const btn = e.target.closest('button');
+  if(!btn) return;
+  if(btn.dataset.day){
+    state.day = btn.dataset.day;
+    state.dist = 'all';
+  } else if(btn.dataset.dist){
+    state.dist = state.dist === btn.dataset.dist ? 'all' : btn.dataset.dist;
+  }
+  document.querySelectorAll('#daySeg button').forEach(b => {
+    if(b.dataset.day) b.classList.toggle('active', state.dist==='all' && b.dataset.day===state.day);
+    if(b.dataset.dist) b.classList.toggle('active', state.dist===b.dataset.dist);
+  });
+  render();
+});
+
+fetch('./data.json?v=' + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    DATA = d;
+    document.getElementById('updated').textContent = d.updated_at + ' 기준';
+    document.getElementById('noKidsList').innerHTML = d.no_kids_tennis.map(x => `
+      <div class="ref-item">
+        <strong>${x.facility} · ${x.district} (자차 약 ${x.drive_min}분)</strong>
+        <span>${x.reason}</span>
+      </div>
+    `).join('');
+    render();
+  });
+</script>
+</body>
+</html>
