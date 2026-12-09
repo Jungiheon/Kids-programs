@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>어린이 수영 구립·시립 강좌 비교 · 광장동</title>
+<meta name="description" content="광장동 기준 자차 30분 안밖 구립·시립·공공 수영장의 어린이 수영 강좌를 지역·수업 형태·가격·이동 시간·재등록/관내/관외 접수일로 비교합니다. 광진·강동·송파·성동·중랑·구리.">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="수영">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+  :root{
+    --ink:#14161a;
+    --muted:#6b7280;
+    --line:#e6e9ee;
+    --bg:#f5f7f9;
+    --card:#fff;
+    --blue:#0b63c5;
+    --blue-bg:#e8f1fc;
+    --teal:#0b7a75;
+    --teal-bg:#e5f4f3;
+    --amber:#8a5a00;
+    --amber-bg:#fff5df;
+    --red:#c2185b;
+    --red-bg:#fdeaf1;
+    --chip:#eef1f4;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px;line-height:1.45;
+    padding-bottom:calc(40px + env(safe-area-inset-bottom));
+    overflow-x:hidden;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 12px}
+
+  header.top{padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:2px}
+  header.top .eyebrow{
+    display:flex;align-items:center;gap:6px;
+    font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--blue);
+  }
+  header.top h1{margin:2px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em}
+  header.top .sub{margin:4px 0 0;font-size:13px;color:#3d424b;font-weight:600}
+  header.top .meta{
+    margin:5px 0 0;font-size:12.5px;color:var(--muted);
+    display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;
+  }
+  header.top .meta .dot{color:#c9ced6}
+
+  .tip-box{
+    margin:10px 0 0;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:12px 14px;font-size:13px;color:#2b3038;
+  }
+  .tip-box .row{display:flex;gap:7px;padding:3px 0}
+  .tip-box .row + .row{border-top:1px dashed #eef0f3;margin-top:3px;padding-top:6px}
+  .tip-box .k{flex:0 0 54px;font-size:12px;font-weight:800;color:var(--blue)}
+  .tip-box .v{flex:1;min-width:0}
+  .tip-box b{font-weight:800}
+
+  .bar{
+    position:sticky;top:0;z-index:30;
+    background:rgba(245,247,249,.97);
+    backdrop-filter:saturate(180%) blur(8px);
+    -webkit-backdrop-filter:saturate(180%) blur(8px);
+    border-bottom:1px solid var(--line);
+    padding:7px 12px 8px;margin:10px -12px 0;
+  }
+  .seg{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:1px}
+  .seg::-webkit-scrollbar{display:none}
+  .seg + .seg{margin-top:5px}
+  .seg .lbl{
+    flex:0 0 auto;align-self:center;font-size:10.5px;font-weight:800;
+    color:#9aa1ab;letter-spacing:.02em;padding-right:1px;
+  }
+  .seg button{
+    flex:0 0 auto;font:inherit;font-size:12.5px;font-weight:700;
+    padding:5px 10px;border-radius:9px;border:1px solid var(--line);
+    background:#fff;color:#3d424b;cursor:pointer;white-space:nowrap;
+  }
+  .seg button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .seg.pick button{border-radius:999px;background:var(--chip);border-color:transparent;font-size:12px;padding:4px 9px}
+  .seg.pick button.active{background:var(--blue);color:#fff}
+
+  .count-line{
+    margin:12px 2px 8px;font-size:12.5px;color:var(--muted);font-weight:600;
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+  }
+  .count-line .tools{display:flex;gap:6px}
+  .count-line .tools button{
+    font:inherit;font-size:11.5px;font-weight:700;color:#4b5563;
+    background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 8px;
+    white-space:nowrap;cursor:pointer;
+  }
+  .count-line .tools button.on{background:var(--amber-bg);border-color:#f0dfae;color:var(--amber)}
+
+  .list{display:flex;flex-direction:column;gap:10px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 15px;box-shadow:0 1px 2px rgba(16,24,40,.03);
+  }
+  .card.rec{border-color:#b9d9f7;box-shadow:0 1px 2px rgba(11,99,197,.06)}
+  .card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .badges{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+  .badge{
+    font-size:11 px;font-weight:700;padding:3px 8px;border-radius:999px;
+    background:var(--chip);color:#3d424b;white-space:nowrap;
+  }
+  .badge.general{background:var(--blue-bg);color:var(--blue)}
+  .badge.small{background:var(--teal-bg);color:var(--teal)}
+  .badge.weekend{background:#f1ebff;color:#5b3ec8}
+  .badge.rec{background:var(--red-bg);color:var(--red)}
+  .drive{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap;padding-top:1px}
+
+  .card h2{margin:7px 0 2px;font-size:16.5px;font-weight:800;letter-spacing:-.015em;line-height:1.3}
+  .facility{font-size:13.5px;font-weight:700;color:#374151}
+  .facility span{color:var(--muted);font-weight:500;font-size:12.5px}
+
+  .price-row{
+    margin:10px 0 8px;padding:9px 11px;border-radius:10px;background:#f7fafd;
+    display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;
+  }
+  .price{font-size:17.5px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+  .price.cheap{color:var(--blue)}
+  .cap{font-size:12.5px;font-weight:600;color:#4b5563}
+
+  .details{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#374151}
+  .details .row{display:flex;gap:8px}
+  .details .lbl{flex:0 0 36px;color:var(--muted);font-weight:600}
+  .details .val{flex:1;min-width:0}
+
+  .reg-mini{margin:0 0 9px;border:1px solid #e9eef4;border-radius:10px;overflow:hidden;font-size:12.5px;background:#fff}
+  .reg-mini .r{display:flex;gap:8px;padding:6px 10px;align-items:flex-start}
+  .reg-mini .r + .r{border-top:1px solid #eef1f5}
+  .reg-mini .rk{flex:0 0 42px;font-weight:800;font-size:10.5px;line-height:16px;border-radius:4px;text-align:center}
+  .reg-mini .rk.renew{background:#f1f2f4;color:#5b6270}
+  .reg-mini .rk.local{background:var(--blue-bg);color:var(--blue)}
+  .reg-mini .rk.outer{background:var(--teal-bg);color:var(--teal)}
+  .reg-mini .rv{flex:1;min-width:0;color:#333;font-weight:600}
+  .reg-mini .r.local-row{background:#fbfdff}
+
+  .note{margin:8px 0 0;font-size:12.5px;color:#4b5563;background:#f9fafb;padding:7px 10px;border-radius:8px}
+
+  .cal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 14px}
+  .cal-day{padding:10px 0;border-bottom:1px solid var(--line)}
+  .cal-day:last-child{border-bottom:none}
+  .cal-day .d{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800}
+  .cal-day .dday{font-size:10.5px;font-weight:800;color:#fff;background:#8b919b;border-radius:999px;padding:2px 7px;letter-spacing:.01em}
+  .cal-day .dday.hot{background:var(--red)}
+  .cal-day .dday.soon{background:#d97706}
+  .cal-day ul{margin:5px 0 0;padding-left:0;list-style:none}
+  .cal-day li{font-size:12.5px;color:#3d424b;margin:3px 0;display:flex;gap:6px}
+  .cal-day li .k{flex:0 0 34px;font-size:10.5px;font-weight:800;line-height:17px;border-radius:4px;text-align:center}
+  .cal-day li .k.renew{background:#f1f2f4;color:#5b6270}
+  .cal-day li .k.local{background:var(--blue-bg);color:var(--blue)}
+  .cal-day li .k.outer{background:var(--teal-bg);color:var(--teal)}
+  .cal-day li .k.all{background:var(--amber-bg);color:var(--amber)}
+  .cal-cap{margin:0 2px 7px;font-size:11.5px;color:var(--muted);font-weight:600}
+
+  .actions{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    font-size:13px;font-weight:700;padding:8px 12px;border-radius:9px;
+    text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  }
+  .btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}
+
+  .empty{padding:32px 16px;text-align:center;color:var(--muted);font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+
+  .ref-sec{margin-top:24px}
+  .ref-sec h3{margin:0 2px 8px;font-size:14px;font-weight:800;color:#374151}
+  .ref-list{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 14px}
+  .ref-item{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .ref-item:last-child{border-bottom:none}
+  .ref-item strong{display:block;font-size:13.5px;color:var(--ink)}
+  .ref-item span{color:var(--muted);font-size:12.5px;display:block;margin-top:1px}
+  .ref-item .rule{color:var(--blue);font-weight:700;font-size:12.5px;display:block;margin-top:2px}
+
+  footer.foot{margin:22px 2px 0;font-size:11.5px;color:#8b919b;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow">🏊 구립 · 시립 · 공공 수영장</div>
+    <h1>어린이 수영 강좌 비교</h1>
+    <p class="sub">광장동 기준 자차 30분 안밖 · 초등 2학년(2018년생) 기준</p>
+    <div class="meta">
+      <span id="updated">2026-12-09 기준</span>
+      <span class="dot">·</span>
+      <span>차량 이동 시간은 광장동 출발 기준</span>
+    </div>
+  </header>
+
+  <div class="tip-box" id="tipBox">
+    <div class="row"><div class="k">가장 가까운</div><div class="v"><b>광진구민체육센터</b> 화·목반 <b>월 22,000원</b> · 자차 3분</div></div>
+    <div class="row"><div class="k">가장 저렴</div><div class="v"><b>서울숲복합문화체육센터</b> 초등 화·목반 <b>월 17,500원</b> · 자차 25분</div></div>
+    <div class="row"><div class="k">주말반</div><div class="v"><b>광진문화예술회관</b> 토요 어린이 수영 <b>월 33,000원</b> · 자차 18분</div></div>
+    <div class="row"><div class="k">소그룹</div><div class="v"><b>시립성동청소년센터</b> 토요 1:5 <b>70,000~110,000원</b> · 구민 제한 없음</div></div>
+  </div>
+
+  <div class="bar">
+    <div class="seg" id="distSeg">
+      <span class="lbl">지역</span>
+      <button data-dist="all" class="active">전체</button>
+      <button data-dist="광진구">광진</button>
+      <button data-dist="강동구">강동</button>
+      <button data-dist="송파구">송파</button>
+      <button data-dist="성동구">성동</button>
+      <button data-dist="중랑구">중랑</button>
+      <button data-dist="구리시">구리</button>
+    </div>
+    <div class="seg pick" id="formSeg">
+      <span class="lbl">형태</span>
+      <button data-form="all" class="active">전체</button>
+      <button data-form="general">일반반</button>
+      <button data-form="small">1:6 소그룹</button>
+      <button data-form="weekend">주말반</button>
+    </div>
+    <div class="seg pick" id="priceSeg">
+      <span class="lbl">가격</span>
+      <button data-price="all" class="active">전체</button>
+      <button data-price="low">3만 이하</button>
+      <button data-price="mid">3~5만</button>
+      <button data-price="high">5~10만</button>
+      <button data-price="top">10만+</button>
+    </div>
+    <div class="seg pick" id="driveSeg">
+      <span class="lbl">자차</span>
+      <button data-drive="all" class="active">전체</button>
+      <button data-drive="10">10분 이내</button>
+      <button data-drive="20">20분 이내</button>
+      <button data-drive="30">30분 이내</button>
+    </div>
+  </div>
+
+  <div class="count-line">
+    <span id="countText">불러오는 중...</span>
+    <span class="tools">
+      <button id="sortBtn" type="button">가격순</button>
+      <button id="recBtn" type="button">⭐ 추천만</button>
+    </span>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <div class="ref-sec">
+    <h3>12월 접수 달력 · 오늘 이후</h3>
+    <p class="cal-cap">접수 단계: 재등록 → 관내(구민·시민) → 관외(타구민·누구나)</p>
+    <div class="cal" id="cal"></div>
+  </div>
+
+  <div class="ref-sec">
+    <h3>지역별 접수일 한눈에</h3>
+    <div class="ref-list" id="regList"></div>
+  </div>
+
+  <div class="ref-sec">
+    <h3>수영장이 없는 시립 청소년센터 (헛걸음 방지)</h3>
+    <div class="ref-list" id="noPoolList"></div>
+  </div>
+
+  <div class="ref-sec">
+    <h3>반·요금 확인이 더 필요한 시설</h3>
+    <div class="ref-list" id="checkList"></div>
+  </div>
+
+  <footer class="foot">
+    수강료·시간·정원은 2026-12-09 공식 안내 기준이며, 달마다 반 편성과 요금이 바뀔 수 있어요.
+    신청 전 각 시설 접수 화면에서 최신 공지를 확인하세요. 아이 이름·생년월일은 넣지 않고 '초2 · 광장동' 기준만 표시합니다.
+  </footer>
+</div>
+
+<script>
+let DATA = null;
+let state = { dist: 'all', form: 'all', price: 'all', drive: 'all', sort: 'price', rec: false };
+
+const PRICE_LABEL = { all: '전체', low: '3만 이하', mid: '3~5만', high: '5~10만', top: '10만+' };
+
+function matchesPrice(fee){
+  if(state.price === 'all') return true;
+  if(fee == null) return false;
+  if(state.price === 'low')  return fee <= 30000;
+  if(state.price === 'mid')  return fee > 30000 && fee <= 50000;
+  if(state.price === 'high') return fee > 50000 && fee <= 100000;
+  if(state.price === 'top')  return fee > 100000;
+  return true;
+}
+
+function filtered(){
+  return DATA.programs.filter(p => {
+    if(state.dist !== 'all' && p.district !== state.dist) return false;
+    if(state.form === 'general' && p.group_type !== 'general') return false;
+    if(state.form === 'small' && p.group_type !== 'small') return false;
+    if(state.form === 'weekend' && !(p.day_type === 'weekend' || p.day_type === 'both')) return false;
+    if(!matchesPrice(p.fee)) return false;
+    if(state.drive !== 'all' && !(p.drive_min <= Number(state.drive))) return false;
+    if(state.rec && !p.recommended) return false;
+    return true;
+  }).sort((a, b) => {
+    if(state.sort === 'drive'){
+      if(a.drive_min !== b.drive_min) return a.drive_min - b.drive_min;
+    }
+    const fa = a.fee == null ? Infinity : a.fee;
+    const fb = b.fee == null ? Infinity : b.fee;
+    if(fa !== fb) return fa - fb;
+    return a.drive_min - b.drive_min;
+  });
+}
+
+function typeBadge(p){
+  if(p.day_type === 'weekend' && p.group_type === 'general') return 'badge weekend';
+  if(p.day_type === 'weekend') return 'badge weekend';
+  return p.group_type === 'small' ? 'badge small' : 'badge general';
+}
+
+function render(){
+  if(!DATA) return;
+  const items = filtered();
+  document.getElementById('countText').textContent =
+    `강좌 ${items.length}개` + (items.length !== DATA.programs.length ? ` / 전체 ${DATA.programs.length}개` : '');
+
+  const listEl = document.getElementById('list');
+  if(!items.length){
+    listEl.innerHTML = '<div class="empty">조건에 맞는 강좌가 없어요. 필터를 하나씩 풀어 보세요.</div>';
+    return;
+  }
+
+  listEl.innerHTML = items.map(p => {
+    const cheap = p.fee != null && p.fee <= 30000;
+    const mapUrl = 'https://map.kakao.com/link/search/' + encodeURIComponent(p.facility);
+    const r = (DATA.facility_reg || {})[p.facility] || {};
+    return `
+      <article class="card ${p.recommended ? 'rec' : ''}">
+        <div class="card-head">
+          <div class="badges">
+            ${p.recommended ? '<span class="badge rec">추천</span>' : ''}
+            <span class="${typeBadge(p)}">${p.type_label}</span>
+            <span class="badge">${p.district}</span>
+          </div>
+          <div class="drive">자차 ${p.drive_min}분 · ${p.drive_km}km</div>
+        </div>
+        <h2>${p.title}</h2>
+        <div class="facility">${p.facility} <span>· ${p.operator}</span></div>
+        <div class="price-row">
+          <div class="price ${cheap ? 'cheap' : ''}">${p.fee_text}</div>
+          <div class="cap">정원 ${p.capacity} · ${p.age}</div>
+        </div>
+        ${r.local ? `
+        <div class="reg-mini">
+          <div class="r"><span class="rk renew">재등록</span><span class="rv">${r.renew}</span></div>
+          <div class="r local-row"><span class="rk local">관내</span><span class="rv">${r.local}</span></div>
+          <div class="r"><span class="rk outer">관외</span><span class="rv">${r.outer}</span></div>
+        </div>` : ''}
+        <div class="details">
+          <div class="row"><div class="lbl">일정</div><div class="val">${p.schedule}</div></div>
+          ${p.address ? `<div class="row"><div class="lbl">주소</div><div class="val">${p.address}</div></div>` : ''}
+        </div>
+        ${(p.note || r.note) ? `<div class="note">${[p.note, r.note].filter(Boolean).join(' ')}</div>` : ''}
+        <div class="actions">
+          <a class="btn primary" href="${p.url}" target="_blank" rel="noopener">수강신청·안내</a>
+          <a class="btn" href="${mapUrl}" target="_blank" rel="noopener">카카오맵</a>
+          ${p.phone ? `<a class="btn" href="tel:${p.phone.replace(/[^0-9+]/g,'')}">${p.phone}</a>` : ''}
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+function renderCalendar(){
+  const el = document.getElementById('cal');
+  const events = DATA.dec_events || [];
+  const today = new Date(); today.setHours(0,0,0,0);
+  const WD = ['일','월','화','수','목','금','토'];
+  const kinds = { renew: '재등록', local: '관내', outer: '관외', all: '관내외' };
+
+  const upcoming = events
+    .map(e => {
+      const dt = new Date(e.date + 'T00:00:00');
+      return { ...e, dt, diff: Math.round((dt - today) / 86400000) };
+    })
+    .filter(e => e.diff >= 0)
+    .sort((a,b) => a.dt - b.dt);
+
+  if(!upcoming.length){
+    el.innerHTML = '<div class="ref-item"><strong>12월 접수 일정이 모두 지났어요</strong><span>다음 달 일정은 각 시설 접수 공지에서 확인해 주세요.</span></div>';
+    return;
+  }
+
+  const byDate = {};
+  upcoming.forEach(e => {
+    const key = e.date;
+    (byDate[key] = byDate[key] || []).push(e);
+  });
+
+  el.innerHTML = Object.keys(byDate).sort().map(key => {
+    const list = byDate[key];
+    const dt = list[0].dt;
+    const diff = list[0].diff;
+    const dday = diff === 0 ? '오늘' : diff === 1 ? '내일' : 'D-' + diff;
+    const cls = diff <= 2 ? 'hot' : diff <= 7 ? 'soon' : '';
+    return `
+      <div class="cal-day">
+        <div class="d">${dt.getMonth()+1}/${dt.getDate()} (${WD[dt.getDay()]}) <span class="dday ${cls}">${dday}</span></div>
+        <ul>${list.map(e => `<li><span class="k ${e.kind}">${kinds[e.kind] || ''}</span><span>${e.text}</span></li>`).join('')}</ul>
+      </div>`;
+  }).join('');
+}
+
+function bindSeg(id, key, attr){
+  document.getElementById(id).addEventListener('click', e => {
+    const btn = e.target.closest('button[' + attr + ']');
+    if(!btn) return;
+    state[key] = btn.getAttribute(attr);
+    document.querySelectorAll('#' + id + ' button').forEach(b => b.classList.toggle('active', b === btn));
+    render();
+  });
+}
+
+bindSeg('distSeg', 'dist', 'data-dist');
+bindSeg('formSeg', 'form', 'data-form');
+bindSeg('priceSeg', 'price', 'data-price');
+bindSeg('driveSeg', 'drive', 'data-drive');
+
+document.getElementById('sortBtn').addEventListener('click', e => {
+  state.sort = state.sort === 'price' ? 'drive' : 'price';
+  e.currentTarget.textContent = state.sort === 'price' ? '가격순' : '가까운순';
+  render();
+});
+
+document.getElementById('recBtn').addEventListener('click', e => {
+  state.rec = !state.rec;
+  e.currentTarget.classList.toggle('on', state.rec);
+  render();
+});
+
+fetch('./data.json?v=' + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    DATA = d;
+    document.getElementById('updated').textContent = d.updated_at + ' 기준';
+    document.getElementById('regList').innerHTML = d.registration_days.map(x => `
+      <div class="ref-item">
+        <strong>${x.district}</strong>
+        <span class="rule">${x.rule}</span>
+        <span>${x.detail}</span>
+      </div>
+    `).join('');
+    document.getElementById('noPoolList').innerHTML = d.no_pool.map(x => `
+      <div class="ref-item">
+        <strong>${x.facility} · ${x.district}</strong>
+        <span>${x.note}</span>
+      </div>
+    `).join('');
+    document.getElementById('checkList').innerHTML = d.needs_check.map(x => {
+      const r = (d.facility_reg || {})[x.facility] || {};
+      return `
+      <div class="ref-item">
+        <strong>${x.facility} · ${x.district}</strong>
+        <span>${x.note}</span>
+        ${r.local ? `<span class="rule">재등록 ${r.renew} · 관내 ${r.local} · 관외 ${r.outer}</span>` : ''}
+      </div>
+    `;
+    }).join('');
+    renderCalendar();
+    render();
+  })
+  .catch(() => {
+    document.getElementById('countText').textContent = '목록을 불러오지 못했어요';
+  });
+</script>
+</body>
+</html>
