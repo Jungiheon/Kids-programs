@@ -338,6 +338,28 @@
    "date_start": "2026-12-15"
   },
   {
+   "id": "guri-safety-center-4012",
+   "status": "open",
+   "title": "구리시 안전체험관 체험신청",
+   "short": "구리 안전체험관",
+   "org": "구리시 안전체험관",
+   "field": "experience",
+   "district": "구리",
+   "weekend": false,
+   "days": "",
+   "schedule": "2026-12-17 ~ 2027-02-28 (회차별 선택)",
+   "target": "어린이집~일반, 초등 포함 (회차 정원 12명)",
+   "fee": "미표기",
+   "seat_label": "잔여 미확인",
+   "seat_detail": "상시 접수 중 · 회차별 잔여는 예약 달력에서 확인 (12/10 확인)",
+   "registration": "상시 접수 (신청 2024-06-11 ~ 2027-02-28)",
+   "note": "문의 070-4123-6218 (안전총괄과) · 겨울 시즌(12/17~2/28) 운영분",
+   "opens_at": null,
+   "opens_label": null,
+   "url": "https://www.guri.go.kr/reserve/selectWebEdcList.do?key=4012&searchAuthSite=AUTE05",
+   "date_start": "2026-12-17"
+  },
+  {
    "id": "gangdong-gangil-101481",
    "status": "open",
    "title": "[12월 재능기부] 영어그림책과 함께하는 UNI's PicBook Time 12/19(토) [B]",
